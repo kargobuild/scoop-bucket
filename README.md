@@ -21,4 +21,4 @@ that release's own `sha256sums.txt`.
 or they will be overwritten by the next release.
 
 Issues and pull requests belong in
-[kargobuild/kargo](https://github.comity/kargobuild/kargo/issues).
+[kargobuild/kargo](https://github.com/kargobuild/kargo/issues).
