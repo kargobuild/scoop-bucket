@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "A fast, modern build and dependency management tool for Kotlin, written in Rust.",
   "homepage": "https://kargo.build",
   "license": "MIT|Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kargobuild/kargo/releases/download/v0.7.0/kargo-x86_64-pc-windows-msvc.zip",
-      "hash": "75657a62967bc84bd8511fe27bd414261a46398d92bcb4a245ac5446fd094196"
+      "url": "https://github.com/kargobuild/kargo/releases/download/v0.8.0/kargo-x86_64-pc-windows-msvc.zip",
+      "hash": "2154f84ca33cc18f31e0617897add534a81302a06504ea18059a54d7d1fc12f6"
     }
   },
   "bin": "kargo.exe",
